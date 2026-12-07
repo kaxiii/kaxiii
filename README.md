@@ -16,7 +16,7 @@
   <tr>
     <td align="center" width="50%">
       <a href="https://kaxiii.github.io/skyline-tycoon/">
-        <img src="./assets/skyline-tycoon.png" width="280" alt="Skyline Tycoon">
+        <img src="skyline-tycoon.png" width="280" alt="Skyline Tycoon">
       </a>
       <h3>🏙️ Skyline Tycoon</h3>
       <a href="https://kaxiii.github.io/skyline-tycoon/">
