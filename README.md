@@ -29,7 +29,7 @@
       </a>
       <h3>🪐 Orbit</h3>
       <a href="https://kaxiii.github.io/Orbit/">
-        <img src="https://img.shields.io/badge/PLAY_NOW-238636?style=for-the-badge&logo=googlechrome&logoColor=white">
+        <img src="orbit.jpg">
       </a>
     </td>
   </tr>
