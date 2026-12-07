@@ -25,7 +25,7 @@
     </td>
     <td align="center" width="50%">
       <a href="https://kaxiii.github.io/Orbit/">
-        <img src="./assets/orbit.png" width="280" alt="Orbit">
+        <img src="orbit.png" width="280" alt="Orbit">
       </a>
       <h3>🪐 Orbit</h3>
       <a href="https://kaxiii.github.io/Orbit/">
